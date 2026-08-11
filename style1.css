@@ -1,0 +1,231 @@
+body {
+    font-family: Arial;
+    max-width: 700px;
+    margin: auto;
+    padding: 20px;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.step {
+    display: none;
+}
+
+.step.active {
+    display: block;
+}
+
+input, select, button {
+    width: 100%;
+    margin: 8px 0;
+    padding: 10px;
+}
+
+button {
+    background: green;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+.result-card {
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    background: #f4f8ff;
+}
+
+.big-number {
+    font-size: 40px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.big-number span {
+    font-size: 16px;
+    font-weight: normal;
+    display: block;
+    margin-top: 5px;
+}
+.green {
+    color: green;
+}
+
+.red {
+    color: red;
+}
+.comparison {
+    text-align: center;
+    font-size: 20px;
+    margin: 15px 0;
+}
+
+.breakdown-item {
+    margin: 8px 0;
+    font-size: 16px;
+}
+.severity-box {
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 15px auto;
+    padding: 12px;
+    border-radius: 8px;
+    background: #ffe6e6;
+    color: #b30000;
+    max-width: 500px;
+}
+.safe {
+    background: #e6ffe6;
+    color: #006600;
+}
+
+.warning {
+    background: #fff5cc;
+    color: #996600;
+}
+
+.danger {
+    background: #ffe6e6;
+    color: #b30000;
+}
+.comparison {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.avg-line {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.your-line {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.difference-line {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.more {
+    color: #b30000;
+}
+
+.less {
+    color: green;
+}
+.share-card{
+    width:1080px;
+    height:1920px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family:Arial;
+    text-align:center;
+    padding:60px;
+}
+
+.share-content{
+    width:100%;
+}
+
+.share-title{
+    font-size:60px;
+    font-weight:bold;
+    margin-bottom:100px;
+    letter-spacing: 6px;
+}
+
+.share-number{
+    font-size:200px;
+    font-weight:bold;
+}
+
+.share-unit{
+    font-size:50px;
+    margin-bottom:120px;
+}
+
+.share-compare{
+    font-size:70px;
+    font-weight:bold;
+    margin-bottom:150px;
+}
+
+.share-hook{
+    font-size:60px;
+    margin-bottom:200px;
+}
+
+.share-footer{
+    font-size:40px;
+    opacity:0.8;
+}
+
+/* RED URGENCY THEME */
+.red-theme{
+    background: linear-gradient(180deg, #8B0000, #cc0000);
+    color: white;
+}
+
+.red-theme .share-number{
+    color: white;
+}
+
+.red-theme .share-compare{
+    color: #ffcccc;
+}
+
+/* GREEN SAFE THEME */
+.green-theme{
+    background: linear-gradient(180deg, #0f9d58, #34a853);
+    color: white;
+}
+
+.green-theme .share-number{
+    color: white;
+}
+
+.green-theme .share-compare{
+    color: #eaffea;
+}
+
+.share-badge{
+    font-size:50px;
+    font-weight:bold;
+    margin-bottom:80px;
+    padding:20px 40px;
+    border-radius:50px;
+    display:inline-block;
+}
+
+.badge-platinum{
+    background:#e5e4e2;
+    color:black;
+}
+
+.badge-gold{
+    background:gold;
+    color:black;
+}
+
+.badge-silver{
+    background:silver;
+    color:black;
+}
+
+.badge-bronze{
+    background:#cd7f32;
+    color:white;
+}
+
+.badge-red{
+    background:#8b0000;
+    color:white;
+}

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+     <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+
+    <title>Carbon Ranking Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="hero">
+
+<div class="progress-container">
+    <div class="progress-bar" id="progressBar"></div>
+</div>
+
+<div class="progress-text" id="progressText">
+    Step 1 of 4
+</div>
+
+    <h1>See Where You Stand in India’s Carbon Ranking</h1>
+    <p>Step through and calculate your yearly emissions.</p>
+</div>
+
+<div class="step" id="step1">
+    <h2>🚗 Step 1: Region & Transport</h2>
+
+    <select id="region">
+        <option value="india">India</option>
+        <option value="us">United States</option>
+        <option value="eu">European Union</option>
+        <option value="asia">Rest of Asia</option>
+    </select>
+    
+    <select id="baseline">
+    <option value="national">India (National Average)</option>
+    <option value="urban">India (Urban Lifestyle)</option>
+    <option value="rural">India (Rural Lifestyle)</option>
+</select>
+
+    <select id="vehicleType">
+        <option value="0">No Vehicle</option>
+        <option value="1">Petrol</option>
+        <option value="2">Diesel</option>
+        <option value="3">CNG</option>
+    </select>
+
+    <input type="number" id="fuel" placeholder="Monthly fuel use">
+    <input type="number" id="lpg" placeholder="Monthly LPG cylinders">
+
+    <button onclick="nextStep(2)">Next</button>
+</div>
+
+<div class="step" id="step2">
+    <h2>Step 2: Electricity</h2>
+    <input type="number" id="electricity" placeholder="Monthly electricity (kWh)">
+    <button onclick="nextStep(3)">Next</button>
+</div>
+
+<div class="step" id="step3">
+    <h2>🍽Step 3: Food</h2>
+
+    <select id="diet" onchange="toggleDiet()">
+        <option value="1">Vegetarian</option>
+        <option value="2">Non-Vegetarian</option>
+        <option value="3">Omnivore</option>
+    </select>
+
+    <div id="vegSection">
+        <input type="number" id="rice" placeholder="Rice (kg/week)">
+        <input type="number" id="wheat" placeholder="Wheat (kg/week)">
+        <input type="number" id="pulses" placeholder="Pulses (kg/week)">
+        <input type="number" id="milk" placeholder="Milk (kg/week)">
+        <input type="number" id="vegetable" placeholder="Vegetables (kg/week)">
+    </div>
+
+    <div id="nonVegSection">
+        <input type="number" id="chicken" placeholder="Chicken (kg/week)">
+        <input type="number" id="fish" placeholder="Fish (kg/week)">
+    </div>
+
+    <button onclick="nextStep(4)">Next</button>
+</div>
+
+<div class="step" id="step4">
+    <h2>🌍Step 4: Lifestyle</h2>
+
+    <input type="number" id="domesticFlight" placeholder="Domestic flight hours/year">
+    <input type="number" id="internationalFlight" placeholder="International flight hours/year">
+
+    <input type="number" id="bus" placeholder="Bus travel (km/year)">
+    <input type="number" id="train" placeholder="Train travel (km/year)">
+
+    <input type="number" id="organicWaste" placeholder="Organic waste (kg/month)">
+    <input type="number" id="plasticWaste" placeholder="Plastic waste (kg/month)">
+
+    <input type="number" id="drinkingWater" placeholder="Daily drinking water (L)">
+    <input type="number" id="bathingWater" placeholder="Daily bathing water (L)">
+    <input type="number" id="otherWater" placeholder="Other water use (L)">
+
+    <input type="number" id="clothing" placeholder="Clothing (kg/year)">
+    <input type="number" id="electronics" placeholder="Electronics (kg/year)">
+
+    <button onclick="calculate()">See My Result</button>
+</div>
+
+<div id="result" class="step"></div>
+
+<script src="script.js"></script>
+
+<!-- Hidden Instagram Share Card -->
+<div id="shareCard" class="share-card" style="display:none;">
+    <div class="share-content">
+        <div class="share-title">CARBON SCORE</div>
+
+        <div id="shareBadge" class="share-badge"></div>
+
+        <div id="shareNumber" class="share-number">0.00</div>
+        <div class="share-unit">tons CO₂ / year</div>
+
+        <div id="shareCompare" class="share-compare"></div>
+
+        <div class="share-footer">
+            Urban emissions are rising.<br>
+            Test your real carbon score.
+        </div>
+
+        <div class="share-brand">carbonrank.in</div>
+    </div>
+</div>
+
+
+</body>
+</html>
